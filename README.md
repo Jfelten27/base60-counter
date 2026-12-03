@@ -1,6 +1,6 @@
 # Circuit Project 3: Base 60 Up/Down Counter
 - CSCE211 Digital Logic Design
-- Group Members: Jose Felton, Katie Kilborn, Wyatt Bowen
+- Group Members: Jose Felten, Katie Kilborn, Wyatt Bowen
 - Completed: Implementation of System, Debugging of System, Creation of Documentation for System
 
 ## Description: 
